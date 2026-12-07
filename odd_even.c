@@ -3,7 +3,7 @@
 #include <math.h>
 //tek ve çift sayıları bulma
 int main()
-{
+{#include <stdio.h>
  int i, unit;
 int numbers[100];
 printf("enter a positive number:");
